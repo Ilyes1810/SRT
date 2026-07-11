@@ -1,0 +1,51 @@
+timestamp,source,type_alerte,description_brute,equipement
+2026-10-14T01:05:00Z,Backup,Job_Success,Sauvegarde incrémentale de la base de données terminée (Durée: 45m).,SRV-DB-01
+2026-10-14T02:15:30Z,Backup,Job_Success,Sauvegarde complète terminée avec succès (Durée: 3h 10m).,SRV-FILE-02
+2026-10-14T03:00:12Z,Backup,Job_Failed,Échec de connexion à l'agent VSS. Timeout après 30000ms.,SRV-MAIL-01
+2026-10-14T03:30:45Z,Backup,Job_Success,Reprise de la sauvegarde serveur mail terminée.,SRV-MAIL-01
+2026-10-14T04:12:00Z,Firewall,Update_Success,Mise à jour des signatures IPS/IDS appliquée avec succès.,FW-MAIN
+2026-10-14T06:45:22Z,Firewall,GeoBlock_Hit,Connexion bloquée depuis une zone restreinte (IP: 198.51.100.44 - Règle: DROP_ASIA).,FW-MAIN
+2026-10-14T07:15:10Z,Firewall,VPN_Login,Connexion VPN SSL réussie pour p.martin (IP: 203.0.113.12).,FW-MAIN
+2026-10-14T07:30:05Z,EDR,Service_Started,Le service Windows Defender Antivirus a démarré.,PC-COM-01
+2026-10-14T08:12:05Z,EDR,Malware_Blocked,Processus bloqué : Adware.Win32.Generic dans C:\Users\j.doe\Downloads\setup.exe.,PC-COM-04
+2026-10-14T08:15:22Z,Firewall,Failed_Login,Échec de connexion VPN (Invalid Password) pour m.smith (IP: 192.168.1.45).,FW-MAIN
+2026-10-14T08:16:01Z,Firewall,Failed_Login,Échec de connexion VPN (Invalid Password) pour m.smith (IP: 192.168.1.45).,FW-MAIN
+2026-10-14T08:17:44Z,Firewall,VPN_Login,Connexion VPN SSL réussie pour m.smith (IP: 192.168.1.45).,FW-MAIN
+2026-10-14T08:22:10Z,EDR,USB_Connected,Clé USB Kingston DataTraveler connectée. Analyse en cours.,PC-RH-02
+2026-10-14T08:25:33Z,EDR,USB_Clean,Analyse clé USB terminée : aucune menace détectée.,PC-RH-02
+2026-10-14T09:05:11Z,EDR,Ransomware_Behavior,Chiffrement massif détecté. Processus inconnu (encrypt.exe) a modifié 450 fichiers en 2s.,SRV-FILE-01
+2026-10-14T09:10:00Z,EDR,Process_Killed,Processus encrypt.exe terminé de force par la règle comportementale.,SRV-FILE-01
+2026-10-14T09:12:45Z,Firewall,Port_Scan,Scan de ports détecté depuis l'IP interne 10.0.5.22 vers le sous-réseau DMZ.,PC-STAGIAIRE-02
+2026-10-14T09:15:20Z,Firewall,Port_Scan,Scan de ports détecté depuis l'IP interne 10.0.5.22 vers le sous-réseau Serveurs.,PC-STAGIAIRE-02
+2026-10-14T09:45:00Z,Firewall,Malicious_IP_Blocked,Trafic sortant bloqué vers IP réputée malveillante (192.0.2.199).,PC-STAGIAIRE-02
+2026-10-14T10:05:12Z,EDR,Suspicious_PowerShell,Exécution de PowerShell avec politique d'exécution contournée (-ExecutionPolicy Bypass).,PC-DEV-01
+2026-10-14T10:12:44Z,EDR,Privilege_Escalation,Exécution suspecte de psexec.exe avec les droits SYSTEM.,SRV-DB-02
+2026-10-14T10:25:00Z,EDR,Credential_Dumping,Tentative d'accès à la mémoire de lsass.exe bloquée (Mimikatz signature hit).,SRV-DB-02
+2026-10-14T10:45:15Z,Backup,Job_Success,Synchronisation des données vers le site de secours PRA terminée.,NAS-BK-02
+2026-10-14T11:02:10Z,Firewall,Unusual_Traffic,Trafic sortant inhabituel (450 MB) sur le port 443 vers un domaine inconnu.,SRV-DB-02
+2026-10-14T11:30:00Z,EDR,PUA_Detected,Application potentiellement indésirable détectée (Toolbar updater). Mise en quarantaine.,PC-RH-01
+2026-10-14T12:00:05Z,Backup,Backup_Deleted,Alerte critique : Le catalogue de sauvegarde principal a été purgé manuellement.,SRV-BK-MASTER
+2026-10-14T12:15:30Z,Firewall,Admin_Login_Success,Connexion administrateur réussie sur l'interface de management depuis IP interne.,FW-MAIN
+2026-10-14T13:10:22Z,Firewall,Brute_Force,Multiples échecs de connexion SSH (root) bloqués par fail2ban (IP: 198.51.100.77).,FW-DMZ
+2026-10-14T13:15:00Z,Firewall,Brute_Force,Multiples échecs de connexion SSH (admin) bloqués par fail2ban (IP: 198.51.100.77).,FW-DMZ
+2026-10-14T13:45:12Z,EDR,Browser_Extension,Extension de navigateur suspecte bloquée dans Google Chrome.,PC-DIR-02
+2026-10-14T14:20:01Z,EDR,USB_Blocked,Périphérique de stockage de masse USB bloqué selon la politique de l'entreprise.,PC-DIR-01
+2026-10-14T14:35:20Z,Backup,Storage_Warning,L'espace de stockage NAS est à 85% de sa capacité.,NAS-BK-01
+2026-10-14T14:50:33Z,EDR,Service_Stopped,Le service Windows Defender Antivirus a été arrêté de manière inattendue.,PC-COMPTA-02
+2026-10-14T14:55:00Z,EDR,Service_Started,Le service Windows Defender Antivirus a été redémarré automatiquement.,PC-COMPTA-02
+2026-10-14T15:15:00Z,Backup,Job_Delayed,Le job d'archivage est en attente de ressources depuis plus de 2 heures.,SRV-ARCHIVE
+2026-10-14T15:45:10Z,Firewall,GeoBlock_Hit,Tentative de connexion HTTP depuis une zone géographique bloquée (Règle GEO-BLOCK).,FW-MAIN
+2026-10-14T16:05:44Z,EDR,Macro_Execution,Exécution d'une macro VBA suspecte dans un document Word (facture_octobre.docm).,PC-COM-02
+2026-10-14T16:10:00Z,EDR,Network_Connection_Blocked,La macro a tenté de télécharger un exécutable depuis hxxp://malicious-test.com/payload.exe.,PC-COM-02
+2026-10-14T16:30:12Z,Firewall,Admin_Login_Failed,Échec de connexion administrateur sur l'interface de management (IP interne).,FW-MAIN
+2026-10-14T16:45:00Z,EDR,Software_Update,Mise à jour de l'agent EDR vers la version 14.5.2 complétée.,PC-GUEST-01
+2026-10-14T17:00:00Z,Backup,Storage_Warning,L'espace de stockage cible pour les sauvegardes est à 95% de sa capacité.,NAS-BK-01
+2026-10-14T17:30:25Z,EDR,Outdated_Agent,L'agent EDR n'a pas communiqué avec la console depuis 14 jours.,PC-GUEST-05
+2026-10-14T18:05:10Z,Firewall,High_Bandwidth,Consommation de bande passante anormale détectée (Service: YouTube).,PC-COM-03
+2026-10-14T19:20:00Z,Backup,Job_Success,Sauvegarde de la configuration réseau terminée.,FW-MAIN
+2026-10-14T20:15:45Z,Firewall,DDoS_Protection,Seuil de requêtes SYN dépassé. Activation de la protection SYN Cookie.,FW-DMZ
+2026-10-14T20:30:00Z,Firewall,DDoS_Protection,Trafic normalisé. Désactivation de la protection SYN Cookie.,FW-DMZ
+2026-10-14T22:00:15Z,Backup,Job_Started,Lancement de la sauvegarde différentielle nocturne.,SRV-FILE-01
+2026-10-14T23:15:30Z,EDR,Scheduled_Scan,Analyse complète du système démarrée par planificateur.,SRV-DB-01
+2026-10-14T23:45:00Z,EDR,Scheduled_Scan_Clean,Analyse complète du système terminée. Aucune menace.,SRV-DB-01
+2026-10-14T23:59:59Z,Backup,Job_Success,Sauvegarde différentielle nocturne terminée avec succès.,SRV-FILE-01
